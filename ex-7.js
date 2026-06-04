@@ -42,7 +42,20 @@ let orders = [
 ];
 
 // Start coding here
-let isArray;
-let creditCardTypeOfBlindermann;
-let productQuantityOfJoannet;
-let totalPurchaseOfDary;
+let isArray = Array.isArray(orders);
+let creditCardTypeOfBlindermann = orders[2].creditCardType;
+let productQuantityOfJoannet = orders[3].productQuantity;
+let totalPurchaseOfDary = orders[1].productPrice * orders[1].productQuantity;
+
+orders.shift();
+console.log(orders);
+
+
+// using loop
+// access ID of each order and -1
+
+for (let i = 0; i < orders.length; i++) {
+  orders[i].id -= 1;
+}
+
+console.log(orders);  
